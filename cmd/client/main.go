@@ -11,10 +11,8 @@ import (
 
 func main() {
 	baseURL := "http://localhost:8080"
-
 	authClient := client.NewAuthHTTPClient(baseURL)
 	secretClient := client.NewSecretHTTPClient(baseURL)
-
 	authService := useCases.NewClientAuthService(authClient)
 	secretService := useCases.NewClientSecretService(secretClient)
 
